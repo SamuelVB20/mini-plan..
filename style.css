@@ -1,0 +1,88 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+.encabezado {
+    background-color: rgb(23, 22, 22);
+    color: white;
+    border-radius: 0px;
+    text-align: center;
+
+}
+
+.navegadore {
+    background-color: rgb(192, 194, 195);
+    border-radius: 20px;
+    text-align: center;
+    display: block;
+}
+
+.tipos{
+    background-color: gainsboro;
+    border-radius: 2px 3px black;
+    margin-left: 350px;
+    margin-right: 200px;
+    
+}
+.deteccion{
+    background-color: gainsboro;
+    border-radius: 2px 3px black;
+    margin-left: 350px;
+    margin-right: 200px;
+
+}
+
+.comunicacion{
+    background-color: gainsboro;
+    border-radius: 2px 3px black;
+    margin-left: 350px;
+    margin-right: 200px
+
+}
+.respuesta{
+    background-color: gainsboro;
+    border-radius: 2px 3px black;
+    margin-left: 350px;
+    margin-right: 200px
+
+}
+
+.recomendaciones{
+    background-color: gainsboro;
+    border-radius: 2px 3px black;
+    margin-left: 350px;
+    margin-right: 200px
+
+}
+
+.objetivos{
+    background-color: gainsboro;
+    border-radius: 2px 3px black;
+    margin-left: 350px;
+    margin-right: 200px
+
+
+}
+
+.estrategias{
+    background-color: gainsboro;
+    border-radius: 2px 3px black;
+    margin-left: 350px;
+    margin-right: 200px
+
+}
+
+.evidencia{
+    background-color: gainsboro;
+    border-radius: 2px 3px black;
+    margin-left: 350px;
+    margin-right: 200px
+
+}
+.pie{
+    background-color: rgb(69, 67, 67);
+    color: blue;
+    text-align: center;
+
+
+}
